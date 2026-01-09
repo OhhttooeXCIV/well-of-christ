@@ -17,17 +17,17 @@ const ZoneSelector = () => {
     return (
         <div className="mb-10 sticky top-20 z-40 py-4 -mx-4 px-4 bg-royal-50/95 dark:bg-royal-950/95 backdrop-blur-lg border-y border-slate-200 dark:border-white/5 transition-all duration-300">
             <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
-                {/* Mobile: Horizontal Scroll | Desktop: Flex Wrap */}
-                <div className="flex overflow-x-auto pb-2 md:pb-0 w-full md:w-auto md:flex-wrap gap-3 hide-scrollbar snap-x">
+                {/* Zones: Horizontal Scroll on Mobile, Centered Flex on Desktop */}
+                <div className="flex overflow-x-auto pb-2 md:pb-0 w-full md:w-auto md:flex-wrap md:justify-center gap-3 hide-scrollbar snap-x px-1">
                     {Object.values(manualData.zones).map(zone => {
                         const isSelected = selectedZones.includes(zone.id);
                         return (
                             <button
                                 key={zone.id}
                                 onClick={() => toggleZone(zone.id)}
-                                className={`snap-start flex-shrink-0 group relative px-6 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all duration-300 flex items-center gap-2 overflow-hidden border
+                                className={`snap-start flex-shrink-0 group relative px-6 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all duration-300 flex items-center gap-2 overflow-hidden border whitespace-nowrap
                                     ${isSelected 
-                                        ? 'bg-slate-900 dark:bg-white text-white dark:text-slate-900 shadow-lg scale-105 border-transparent ring-1 ring-slate-900/20 dark:ring-white/20' 
+                                        ? 'bg-slate-900 dark:bg-white text-white dark:text-slate-900 shadow-md scale-105 border-transparent ring-1 ring-slate-900/20 dark:ring-white/20' 
                                         : 'bg-white dark:bg-slate-800 text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-700 border-slate-200 dark:border-white/10'
                                     }`}
                             >
@@ -39,8 +39,9 @@ const ZoneSelector = () => {
                     })}
                 </div>
                 
+                {/* Focus Mode Toggle */}
                 {selectedZones.length > 0 && (
-                    <div className="w-full md:w-auto flex justify-end">
+                    <div className="w-full md:w-auto flex justify-end px-1">
                         <button 
                             onClick={() => setFocusMode(!focusMode)}
                             className={`flex items-center gap-2 px-4 py-2 rounded-lg text-[10px] font-bold uppercase tracking-widest transition-all

@@ -13,9 +13,11 @@ const GenesisCard = ({ onOpen }) => {
             <div className="absolute inset-0 bg-gradient-to-r from-indigo-950 via-slate-900 to-indigo-950 transition-transform duration-700 group-hover:scale-105"></div>
             <div className="absolute inset-0 opacity-10 pointer-events-none"></div>
             
-            {/* Fixed Alignment: Symmetrical Diagonals */}
-            <div className="absolute top-12 left-12 w-2 h-2 bg-indigo-400 rounded-full animate-pulse"></div>
-            <div className="absolute bottom-12 right-12 w-3 h-3 bg-gold-400 rounded-full animate-bounce"></div>
+            {/* Fixed Alignment: Symmetrical Diagonals & Identical Size & Distance */}
+            {/* Top Left Dot - 8 units from top/left, size 2 units */}
+            <div className="absolute top-8 left-8 w-2 h-2 bg-indigo-400 rounded-full animate-pulse"></div>
+            {/* Bottom Right Dot - 8 units from bottom/right, size 2 units (matched) */}
+            <div className="absolute bottom-8 right-8 w-2 h-2 bg-gold-400 rounded-full animate-bounce"></div>
 
             <div className="absolute inset-0 p-8 flex flex-col justify-center items-center text-center z-10">
                 <div className="w-20 h-20 rounded-full bg-white/5 backdrop-blur-md flex items-center justify-center mb-6 border border-white/10 group-hover:border-gold-500/50 group-hover:bg-gold-500/10 transition-all duration-500 shadow-2xl">
