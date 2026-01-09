@@ -1,16 +1,57 @@
-# React + Vite
+## The Well of Christ - Kingdom Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+"But whosoever drinketh of the water that I shall give him shall never thirst..." — John 4:14
 
-Currently, two official plugins are available:
+## Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+The Well of Christ (WCM) is a progressive web application (PWA) designed as a digital discipleship manual. It transforms static theological notes into an interactive "Kingdom Dashboard." The app guides users from "Milk to Meat" through 17 thematic zones, fostering intimacy with God through interactive study, prayer, and reflection.
 
-## React Compiler
+## Key Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Zone-Based Navigation: Modules are grouped into logical spiritual zones (Foundation, Intimacy, Warfare, Library).
 
-## Expanding the ESLint configuration
+Interactive Lessons: Features like Research Tasks, Word Studies, and Reflections move users from passive reading to active digging.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Kingdom UI: A "Spectacular" aesthetic using Glassmorphism, Royal Colors (Gold/Slate), and premium typography (Cinzel, Lora).
+
+Localization: Fully bilingual (English / Sesotho).
+
+Offline-First Architecture: Built on React + Vite for speed and persistence via LocalStorage.
+
+## Quick Start
+
+Clone the repository:
+
+git clone [https://github.com/your-repo/well-of-christ.git](https://github.com/your-repo/well-of-christ.git)
+cd well-of-christ
+
+
+## Install dependencies:
+
+npm install
+
+
+## Run development server:
+
+npm run dev
+
+
+## Build for production:
+
+npm run build
+
+
+## Tech Stack
+
+Framework: React 18 + Vite
+
+Styling: Tailwind CSS + Custom "Royal" Theme
+
+Icons: Lucide React
+
+State: React Context API + LocalStorage Persistence
+
+## Project Lead
+
+Designed and developed by Sanfoka Digital.
+Lead developer - Ntula Otto Thoso
