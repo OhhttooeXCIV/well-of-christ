@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Scroll, ChevronUp, ArrowRight } from 'lucide-react';
-import { useApp } from '../../context/app=-context';
+import { useApp } from '../../context/app-context';
 import { manualData } from '../../data/manual-data';
 
 const ExecutiveSummary = () => {
