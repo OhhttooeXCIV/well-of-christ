@@ -2,11 +2,11 @@ import React, { useMemo, useState } from 'react';
 import { useApp } from '../../context/app-context';
 import { manualData } from '../../data/manual-data';
 import { SearchX, Heart, ArrowUpRight, Check, Eye as EyeIcon, EyeOff, Scroll, ChevronUp, ArrowRight, Droplets } from 'lucide-react';
-import LessonReader from './layout/lesson-reader'; 
+import LessonReader from '../layout/lesson-reader'; 
 import ExecutiveSummary from '../ui/executive-summary';
 import GenesisCard from '../ui/genesis-card';
 import ZoneSelector from '../ui/zone-selector';
-import ModuleCard from '../ui/module/-card';
+import ModuleCard from '../ui/module-card';
 
 const Dashboard = () => {
     const { selectedZones, focusMode, t } = useApp();
