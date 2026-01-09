@@ -1,19 +1,20 @@
 import React, { useMemo, useState } from 'react';
 import { useApp } from '../../context/app-context';
 import { manualData } from '../../data/manual-data';
+// Import the Engine
+import LessonReader from './lesson-reader'; 
 import { 
-    Droplets, Crown , Coins, ScrollText, Baby, Wind, Layers, 
+    Droplets, Crown, Coins, ScrollText, Baby, Wind, Layers, 
     Sword, Book, Eye, Flame, Heart, ShieldAlert, Archive, List, Quote, 
-    Scroll, ChevronUp, ArrowRight, ArrowUpRight, SearchX, Eye as EyeIcon, EyeOff, Check 
+    Scroll, ChevronUp, ArrowRight, ArrowUpRight, SearchX, Eye as EyeIcon, EyeOff, Check
 } from 'lucide-react';
 
-// Icon Map helper to convert string names to components
 const IconMap = {
-    Droplets, Crown, Heart, Coins, ScrollText, Baby, Wind, Layers, 
-    Sword, Book, Eye, Flame, ShieldAlert, Archive, List, Quote
+    Droplets, Crown, Coins, ScrollText, Baby, Wind, Layers, 
+    Sword, Book, Eye, Flame, Heart, ShieldAlert, Archive, List, Quote
 };
 
-// --- Sub-Components (Internal to Dashboard for now) ---
+// --- Sub-Components ---
 
 const ExecutiveSummary = () => {
     const { t } = useApp();
@@ -135,16 +136,20 @@ const ZoneSelector = () => {
     );
 };
 
-const ModuleCard = ({ module }) => {
-    const IconComponent = IconMap[module.icon];
+const ModuleCard = ({ module, onClick }) => {
+    // Safely retrieve icon from map
+    const IconComponent = IconMap[module.icon] || Heart; 
     
     return (
-        <div className="group bg-white dark:bg-slate-800/50 rounded-2xl p-6 border border-slate-100 dark:border-white/5 hover:border-gold-500/30 dark:hover:border-gold-500/30 transition-all duration-300 cursor-pointer flex flex-col h-full hover:-translate-y-1 hover:shadow-2xl relative overflow-hidden">
+        <div 
+            onClick={onClick}
+            className="group bg-white dark:bg-slate-800/50 rounded-2xl p-6 border border-slate-100 dark:border-white/5 hover:border-gold-500/30 dark:hover:border-gold-500/30 transition-all duration-300 cursor-pointer flex flex-col h-full hover:-translate-y-1 hover:shadow-2xl relative overflow-hidden"
+        >
             <div className="absolute inset-0 bg-gradient-to-br from-gold-500/0 to-gold-500/0 group-hover:from-gold-500/5 group-hover:to-transparent transition-all duration-500"></div>
             
             <div className="flex justify-between items-start mb-6 relative z-10">
                 <div className="w-12 h-12 rounded-xl bg-slate-50 dark:bg-white/5 flex items-center justify-center text-slate-400 dark:text-slate-500 group-hover:bg-gold-500 group-hover:text-white transition-all duration-300 shadow-sm group-hover:shadow-gold-500/20">
-                    {IconComponent && <IconComponent className="w-6 h-6" />}
+                    <IconComponent className="w-6 h-6" />
                 </div>
                 <ArrowUpRight className="w-4 h-4 text-slate-300 group-hover:text-gold-500 transition-colors" />
             </div>
@@ -162,10 +167,9 @@ const ModuleCard = ({ module }) => {
     );
 };
 
-// --- Main Dashboard Component ---
-
 const Dashboard = () => {
     const { selectedZones, focusMode, t } = useApp();
+    const [activeLesson, setActiveLesson] = useState(null); // Local state for navigation
 
     const displayedModules = useMemo(() => {
         if (selectedZones.length === 0) return [];
@@ -173,11 +177,43 @@ const Dashboard = () => {
         return manualData.modules.filter(m => activeModuleIds.includes(m.id));
     }, [selectedZones]);
 
+    // Handle opening a module (auto-selects first lesson for now)
+    const handleModuleSelect = (module) => {
+        // Special handle for Genesis tab if passed via ID manually
+        if (module.id === 'tab1') {
+             if (manualData.genesis.lessons && manualData.genesis.lessons.length > 0) {
+                setActiveLesson(manualData.genesis.lessons[0]);
+                window.scrollTo(0,0);
+                return;
+             }
+        }
+
+        if (module.lessons && module.lessons.length > 0) {
+            setActiveLesson(module.lessons[0]);
+            window.scrollTo(0,0);
+        } else {
+            // Find module data from manualData if passed just as a summary object
+            const fullModule = manualData.modules.find(m => m.id === module.id);
+            if (fullModule && fullModule.lessons && fullModule.lessons.length > 0) {
+                 setActiveLesson(fullModule.lessons[0]);
+                 window.scrollTo(0,0);
+            } else {
+                 alert("Content coming in next update.");
+            }
+        }
+    };
+
+    // If we are reading a lesson, show the Reader instead of the Grid
+    if (activeLesson) {
+        return <LessonReader lesson={activeLesson} onBack={() => setActiveLesson(null)} />;
+    }
+
     return (
         <main className="max-w-7xl mx-auto px-4 pb-32 pt-8">
             <div className={`transition-all duration-700 ease-in-out overflow-hidden ${focusMode && selectedZones.length > 0 ? 'max-h-0 opacity-0' : 'max-h-[2000px] opacity-100 py-8'}`}>
-                <ExecutiveSummary />
-                <GenesisCard onOpen={() => alert("Navigate to Tab 1")} />
+                {/* Ensure components are defined or imported */}
+                <ExecutiveSummary /> 
+                <GenesisCard onOpen={() => handleModuleSelect({ id: 'tab1' })} />
             </div>
 
             <ZoneSelector />
@@ -186,7 +222,7 @@ const Dashboard = () => {
                 {displayedModules.length > 0 ? (
                     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 animate-fade-in">
                         {displayedModules.map(mod => (
-                            <ModuleCard key={mod.id} module={mod} />
+                            <ModuleCard key={mod.id} module={mod} onClick={() => handleModuleSelect(mod)} />
                         ))}
                     </div>
                 ) : (
@@ -205,5 +241,4 @@ const Dashboard = () => {
         </main>
     );
 };
-
 export default Dashboard;
