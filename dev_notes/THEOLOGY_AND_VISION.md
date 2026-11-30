@@ -4,7 +4,7 @@
 
 The existing ministry vision is relationship with God rather than external reliance: John 4:14, from cisterns to wells. The Kingdom Dashboard organizes Foundation, Intimacy, Warfare and Library experiences. Preserve that structure and the role of English and Sesotho.
 
-Living Word extends this vision with an encounter → examination → discernment → practice (where appropriate) → return → integration loop. Inquiry and meditation do not require an action target. Study activity is not a measure of holiness, salvation or divine approval.
+The private Living Word edition extends this vision with an encounter → examination → discernment → practice (where appropriate) → return → integration loop. Inquiry and meditation do not require an action target. Study activity is not a measure of holiness, salvation or divine approval.
 
 ## Source continuity
 
@@ -14,6 +14,6 @@ The formation themes of identity, surrender, rest, service and witness are edito
 
 ## Guardrails
 
-Do not attribute suffering to hidden disobedience, diagnose spiritual or clinical states, claim certainty about divine instructions, or equate self-denial with loss of dignity. Compassion and intercession preserve consent and boundaries. Manuscript alignment is not textual authority. User and editorial observations remain distinguishable. Preserve the ministry's cultural context; the public service does not claim apostolic endorsement of new editorial assessments.
+Do not attribute suffering to hidden disobedience, diagnose spiritual or clinical states, claim certainty about divine instructions, or equate self-denial with loss of dignity. Compassion and intercession preserve consent and boundaries. Manuscript alignment is not textual authority. User and editorial observations remain distinguishable. Preserve the ministry's cultural context; the public study site does not claim apostolic endorsement of new editorial assessments.
 
-Use the existing onyx/gold aesthetic, with readable typography, accessible controls and consistent layouts. Avoid theatrical effects that obstruct study.
+Use the public Kingsmen forest-green/gold aesthetic and preserve the Kingdom Manual's onyx/gold identity, with readable typography, accessible controls and consistent layouts. Avoid theatrical effects that obstruct study.
