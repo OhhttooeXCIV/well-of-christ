@@ -1,13 +1,7 @@
 # Content and evidence governance
 
-The existing public lesson source is `src/data/manual-data.js`. Add content to the correct module's lessons list using unique stable IDs. Existing block types include header, text, scripture, research-task, reflection, word-study and case-study; inspect `src/components/layout/lesson-reader.jsx` before adding types. Keep English/Sesotho UI translations in `src/data/translations.js`.
+The public Kingsmen dataset is an allowlisted projection from the original devotional neural archive. Themes retain stable IDs, titles, inferred status, date ranges, anchor references, books, motifs and Scripture-entry IDs. Scripture entries retain references, book, testament, day, date and theme ID. Network edges retain IDs, endpoints and shared references/books/motifs only. No private contributor identities, message highlights, audio analytics, raw Scripture quotations or speculative historical prose are published. Connections are editorial prompts, not proof. Do not invent missing days or imply historical chronology beyond recorded metadata.
 
-## Private research and formation
+The existing Kingdom Manual content remains in src/data/manual-data.js and interface translations in translations.js. Add content with unique IDs and verified rights. Keep private original sources, recordings, journals, critiques, database and historical versions outside this repo. Confirm permission before publishing additional material or Bible translations. Preserve source attribution and record correction separately; use synthetic data in tests.
 
-Private source files, transcripts, original paragraphs, personal journal records, source archives and database exports belong outside the repository. The local service accepts a source identifier supplied by the user; it does not contain the private corpus. For future ingestion, require stable source ID, title, author/attribution, rights status, source hash, version label, paragraph locator and review state. Repeated hashes are deduplicated; distinct revisions remain linked rather than overwritten.
-
-A comparison must distinguish explicit version lineage, a documented teaching sequence, editorial thematic connections and uncertain chronology. Preserve original wording, record corrections separately, and never invent missing teaching days. A source quotation is not an editorial conclusion. Rights for Bible translations, third-party books, recordings and ministry materials must be confirmed before public inclusion.
-
-## Review criteria
-
-A content change needs source provenance, consent/rights approval where applicable, context-sensitive interpretation, accessible presentation and review of English/Sesotho wording. Keep historical notes separate from current devotional entries. Use synthetic fixtures in tests, no personal details. See [vision](THEOLOGY_AND_VISION.md) for pastoral safeguards and [roadmap](ROADMAP.md) for ingestion work.
+See the [vision](THEOLOGY_AND_VISION.md) and [roadmap](ROADMAP.md).

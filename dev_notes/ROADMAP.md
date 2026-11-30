@@ -1,33 +1,17 @@
-# Living Word integration plan
+# Public Kingsmen roadmap
 
-Baseline: existing React/Vite dashboard and private v9.2 source progression. This is a public-safe integration branch, not a copy of the private release. Prior private automated test results do not establish this branch's readiness.
+Owner clarification supersedes the earlier Python integration proposal. Enhance the original devotional HTML as the public experience; preserve the private Living Word v9.2 separately. Do not integrate its Python service into the public app.
 
-| ID | Priority | Work and acceptance criteria | Dependencies | State |
-|---|---|---|---|---|
-| WCM-01 | P0 | Establish single repository, canonical docs, community files, public-safe Python workflows; no private corpus or archives in tree | None | Implemented on integration branch; verify CI |
-| WCM-02 | P0 | Fix React lint/build failures, add desktop/mobile browser tests for navigation, reader, draft preservation, keyboard focus and forms | 01 | Open |
-| WCM-03 | P0 | Threat model; test token, origin, loopback, malformed input and backup/restore; encryption design and recovery test before sensitive production usage | 01 | Partial |
-| WCM-04 | P1 | Connect existing React study interface to local service through a narrowly scoped same-origin local gateway; offline/error/empty states and migration rehearsal | 02,03 | Open |
-| WCM-05 | P1 | Source ingestion with rights, hashes, provenance, stable IDs and version links; source reader with paging, no private data in public build | 03,04 | Open |
-| WCM-06 | P1 | Theological version control: immutable revisions, evidence and counterargument, user-confirmed relationships, compare revisions, export/restore | 04,05 | Open |
-| WCM-07 | P1 | Weekly golden thread, intercession and Sankofa return UI; retain inquiry/meditation/practice distinction, no holiness scores | 04 | Open |
-| WCM-08 | P2 | Licensed Bible/context reader, verified English/Sesotho, reviewed audio/handwritten ingestion and optional local semantic search | 05,06 | Open |
-| WCM-09 | P0 | Review deployment, access controls, licensing and release evidence; verify required checks/branch rules | 02,03 | Open |
+| ID | Priority | Acceptance criteria | State |
+|---|---|---|---|
+| WCM-01 | P0 | Canonical docs, governance, original public theme corpus projection, no private messages or identity data | Implemented on PR #3; CI pending |
+| WCM-02 | P0 | Verify actual desktop/mobile, keyboard controls, search, pagination, bounded readers and storage; correct failures | Open |
+| WCM-03 | P0 | Confirm public data boundary, local storage notices, no remote collection; private encryption/recovery tracked separately | Partial |
+| WCM-04 | P1 | Static hosted preview, root Kingsmen entry and preserved ministry manual; no Python dependency | Static entry implemented; hosted verification open |
+| WCM-05 | P1 | Document approved source ingestion, deduplication and rights checks | Open |
+| WCM-06 | P1 | Public editorial provenance and relationship labels; private theological version control remains private | Partial |
+| WCM-07 | P1 | Verify weekly reflections, golden thread, map, reference practice, studio, bookmarks | Implemented; browser verification pending |
+| WCM-08 | P2 | Licensed Bible text only where permitted, complete language support, offline caching with tests | Open |
+| WCM-09 | P0 | Verify actual CI, community profile, rights decision and release gates | Open |
 
-## Seven-phase Hourglass execution
-
-1. Discover: inspect source lineage, repository and user workflows.
-2. Define: set public/private boundary, scope and acceptance criteria.
-3. Analyse: identify duplicate functions, theological and engineering risks.
-4. Design: establish canonical data/API contracts and a single frontend.
-5. Implement: deliver in dependency order with tests.
-6. Verify: CI, security, accessibility and physical device UAT; report actual results.
-7. Operate: release notes, backups, rollback and evidence register.
-
-## Release gate
-
-No claim of production readiness before successful CI, browser UAT, rights review, safe data storage and recovery. No forced migration. The public distribution excludes the private corpus and original archives; keep the original ZIP locally.
-
-## Community standards target
-
-Project checklist: README, contributing guide, code of conduct, security policy, issue templates, PR template, support guidance, licence decision. Seven documentation controls are supplied by the integration branch; licence grant remains pending. This is a transparent project checklist (7/8 = 87.5%), not GitHub's official community profile percentage. Verify GitHub recognition after merging. Do not invent an open-source licence.
+Seven-phase Hourglass: discover source lineage; define public/private boundary; analyse privacy and duplicate work; design static experience; implement; verify CI/UAT; operate with documented release and rollback. No spiritual maturity scoring. The internal governance checklist has seven of eight controls (87.5%); GitHub community profile is independently verified only after merge. Licence grant remains pending.

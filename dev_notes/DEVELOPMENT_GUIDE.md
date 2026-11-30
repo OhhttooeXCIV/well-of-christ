@@ -1,23 +1,17 @@
 # Development guide
 
-## Architecture and canonical ownership
+## Two editions, separate boundaries
 
-- `src/`: existing React/Vite dashboard; lesson reader, layout, shared UI and Context.
-- `src/data/manual-data.js`: existing public lesson content; `translations.js` owns interface translations.
-- `formation_service/`: local Python service adapted from private Living Word v9.2 formation workflows. SQLite stores personal entries, return dates, weekly reflections and prayer intentions; generic comparison works on user-supplied paragraphs.
-- `dev_notes/`: canonical documentation; do not introduce duplicate README copies or parallel frontend snapshots.
-- `.github/`: contribution and quality gates.
+The public Kingsmen experience uses Vite as a build tool, vanilla HTML/CSS/JS in `src/kingsmen/`, and a public-safe JSON dataset. The original React Kingdom Manual remains at `ministry.html`; its existing components and content are preserved. Both are static build entries. No Python or SQLite is required for the public repository. The private Living Word v9.2 remains a separate local application, with private data and independent release history.
 
-The React app currently persists UI preferences and study state in localStorage. The Python service is independent. Do not describe it as integrated or migrate data until an explicit migration and rollback path is tested. See [roadmap](ROADMAP.md).
+## Build and tests
 
-## Local commands
+Use Node 22, `npm ci`, `npm run dev`, `npm run lint`, `npm run build` and `node --test tests/kingsmen-data.test.mjs`. Vite emits static files to dist. A build is not evidence of browser usability; verify desktop/mobile layouts, navigation, filters, local persistence and keyboard interaction.
 
-From the root, `npm ci`, `npm run dev`, `npm run lint`, `npm run build`. Python: `python -m unittest discover -s formation_service -v`; `python -m formation_service.server`. Use `KINGSMEN_DB` to select a local SQLite path; never point tests at a real database. The server accepts same-origin requests with X-Atlas-Token and does not enable cross-origin access. It serves JSON only. Session tokens must not be committed or logged outside the terminal.
+## Canonical ownership
 
-## Engineering rules
+`index.html` is the Kingsmen entry; `src/kingsmen/app.js` controls views, `style.css` owns the public design system, `study-data.json` holds the approved public projection. `ministry.html` and the existing React src components retain the manual. Do not add archived HTML snapshots, private DBs or duplicate docs. LocalStorage is device-only, plaintext and not a backup. No automatic upload or sync. Avoid entering sensitive personal information.
 
-Reuse existing React components and design tokens, support keyboard controls and responsive reflow, bound long readers, and keep draft input intact when opening a source. Avoid new dependencies without a clear reason. Document API changes and write regression tests; preserve existing data and avoid destructive migrations. Public hosting of the React build does not imply hosting the local Python service.
+## Quality gates
 
-CI runs lint, build and Python unit tests. Existing lint/build failures must be corrected rather than suppressed. Branch changes through a reviewable PR; require successful checks before merge. Branch protection is an administrator task until verified.
-
-The local formation DB is plaintext. Keep it on a private machine; back it up securely before changing versions. Never run the development service on a public interface.
+CI runs dataset tests, syntax, React lint and Vite build. Do not suppress failures. Use reviewable PRs, verify deployed output before release, and keep independent private edition changes out of this public repo.

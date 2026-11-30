@@ -3,10 +3,10 @@
 ## Changes and rationale
 
 ## Verification evidence
-- [ ] React lint and build (or documented failure)
-- [ ] Python tests
-- [ ] Accessibility and responsive review where applicable
+- [ ] Node dataset tests and syntax checks
+- [ ] React lint and Vite build
+- [ ] Accessibility and responsive review
 - [ ] No secrets, private content, DBs or duplicate artifacts
-- [ ] Source attribution and rights reviewed where applicable
+- [ ] Source attribution and rights reviewed
 
 ## Known limitations / rollback

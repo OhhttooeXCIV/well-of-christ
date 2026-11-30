@@ -1,37 +1,30 @@
-# Well of Christ | Kingdom Dashboard
+# Well of Christ | Kingsmen
 
-> John 4:14 — The Well of Christ.
+Kingsmen is the public devotional and connected study edition, derived from `kingsmen_devotional_study_neural_theme_network.html`. The existing Kingdom Manual remains at `ministry.html`. Living Word v9.2 is a separate private Python/SQLite edition and is not part of the public build.
 
-A digital discipleship and theological research workspace. The existing React dashboard is the public-facing learning experience; Living Word provides the foundation for a private, local-first formation and research service.
+## Run
 
-## Run the dashboard
-
-Requires Node.js 22 (or another version supported by Vite 7).
-
+Node.js 22 and npm:
 ```sh
 npm ci
 npm run dev
+npm run build
+npm run preview
 ```
+No Python server, token or database is needed for the public app. Publish the Vite `dist/` directory with a static host. No deployment is claimed until a hosted smoke test passes.
 
-Use `npm run build` and `npm run lint` for engineering checks.
+## Study features
 
-## Local formation service
+Devotional week, six-day reflections, golden thread, theme archive, Scripture-reference search, interactive neural map with evidence labels, bookmarks, reference practice and downloadable Word Studio cards. Reflections and bookmarks stay in local browser storage; this is not encryption or cross-device synchronization.
 
-Python 3.10+, standard library only. From the repository root:
-
-```sh
-python -m unittest discover -s formation_service -v
-python -m formation_service.server
-```
-
-The service binds to 127.0.0.1:8765 and prints a session token. It is a separate local API, not yet connected to the React dashboard. Do not expose it to the internet. Private data is stored locally and is not encrypted. Start with synthetic fixtures or locally supplied material; do not commit personal notes, manuscripts or unlicensed content.
+The public dataset is a restricted projection of the original HTML: 23 themes, 184 Scripture-reference records and 94 evidenced links. No raw group messages, member names, activity analytics or Bible quotation text. Inferred theme titles are marked. Public-facing review of content rights remains required.
 
 ## Documentation
 
-- [Vision and theological principles](dev_notes/THEOLOGY_AND_VISION.md)
-- [Architecture, setup and development](dev_notes/DEVELOPMENT_GUIDE.md)
-- [Content and evidence governance](dev_notes/CONTENT_GUIDE.md)
-- [Implementation plan and readiness](dev_notes/ROADMAP.md)
-- [Contributing](CONTRIBUTING.md), [Security](SECURITY.md), [Support](SUPPORT.md)
+- [Vision](dev_notes/THEOLOGY_AND_VISION.md)
+- [Development](dev_notes/DEVELOPMENT_GUIDE.md)
+- [Content governance](dev_notes/CONTENT_GUIDE.md)
+- [Roadmap](dev_notes/ROADMAP.md)
+- [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Support](SUPPORT.md)
 
-The public repository does not confer a licence to redistribute ministry content. Licensing is pending owner approval. Existing offline, translation completeness and accessibility claims require acceptance testing.
+Run `node --test tests/kingsmen-data.test.mjs`, `npm run lint` and `npm run build`. Licence remains pending owner approval.
