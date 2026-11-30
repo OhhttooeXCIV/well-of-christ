@@ -15,7 +15,7 @@ No Python server, token or database is needed for the public app. Publish the Vi
 
 ## Study features
 
-Devotional week, six-day reflections, golden thread, theme archive, Scripture-reference search, interactive neural map with evidence labels, bookmarks, reference practice and downloadable Word Studio cards. Reflections and bookmarks stay in local browser storage; this is not encryption or cross-device synchronization.
+Architecture of the Well guided journey (four zones, four movements and a final challenge), devotional week, six-day reflections, golden thread, theme archive, Scripture-reference search, interactive neural map with evidence labels, bookmarks, reference practice and downloadable Word Studio cards. Reflections and bookmarks stay in local browser storage; this is not encryption or cross-device synchronization.
 
 The public dataset is a restricted projection of the original HTML: 23 themes, 184 Scripture-reference records and 94 evidenced links. No raw group messages, member names, activity analytics or Bible quotation text. Inferred theme titles are marked. Public-facing review of content rights remains required.
 

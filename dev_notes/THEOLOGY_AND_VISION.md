@@ -17,3 +17,7 @@ The formation themes of identity, surrender, rest, service and witness are edito
 Do not attribute suffering to hidden disobedience, diagnose spiritual or clinical states, claim certainty about divine instructions, or equate self-denial with loss of dignity. Compassion and intercession preserve consent and boundaries. Manuscript alignment is not textual authority. User and editorial observations remain distinguishable. Preserve the ministry's cultural context; the public study site does not claim apostolic endorsement of new editorial assessments.
 
 Use the public Kingsmen forest-green/gold aesthetic and preserve the Kingdom Manual's onyx/gold identity, with readable typography, accessible controls and consistent layouts. Avoid theatrical effects that obstruct study.
+
+## The Well as the public learning framework
+
+The latest presentation supplies the four architectural zones; the companion video supplies Courage to Stop Hiding, Sankofa: Returning, Glory in the Valley, Posture of a Servant, and a final examination of conditional rest. These are related but not interchangeable structures. The public guide connects them to the original archive without imposing a maturity ladder. See the content guide for source coverage and limitations.

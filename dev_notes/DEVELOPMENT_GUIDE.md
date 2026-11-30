@@ -10,7 +10,7 @@ Use Node 22, `npm ci`, `npm run dev`, `npm run lint`, `npm run build` and `node 
 
 ## Canonical ownership
 
-`index.html` is the Kingsmen entry; `src/kingsmen/app.js` controls views, `style.css` owns the public design system, `study-data.json` holds the approved public projection. `ministry.html` and the existing React src components retain the manual. Do not add archived HTML snapshots, private DBs or duplicate docs. LocalStorage is device-only, plaintext and not a backup. No automatic upload or sync. Avoid entering sensitive personal information.
+`index.html` is the Kingsmen entry; `src/kingsmen/app.js` controls views, `style.css` owns the public design system, `study-data.json` holds the public reference projection; `well-guide.json` owns source-derived guide metadata, and `well.js` renders the guided journey using canonical theme IDs. `ministry.html` and the existing React src components retain the manual. Do not add archived HTML snapshots, private DBs or duplicate docs. LocalStorage is device-only, plaintext and not a backup. No automatic upload or sync. Avoid entering sensitive personal information.
 
 ## Quality gates
 

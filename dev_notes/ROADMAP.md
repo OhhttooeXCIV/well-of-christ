@@ -4,13 +4,13 @@ Owner clarification supersedes the earlier Python integration proposal. Enhance 
 
 | ID | Priority | Acceptance criteria | State |
 |---|---|---|---|
-| WCM-01 | P0 | Canonical docs, governance, original public theme corpus projection, no private messages or identity data | Implemented on PR #3; CI pending |
+| WCM-01 | P0 | Canonical docs, governance, original public theme corpus projection, no private messages or identity data | Implemented on PR #3; previous baseline CI passed |
 | WCM-02 | P0 | Verify actual desktop/mobile, keyboard controls, search, pagination, bounded readers and storage; correct failures | Open |
 | WCM-03 | P0 | Confirm public data boundary, local storage notices, no remote collection; private encryption/recovery tracked separately | Partial |
 | WCM-04 | P1 | Static hosted preview, root Kingsmen entry and preserved ministry manual; no Python dependency | Static entry implemented; hosted verification open |
-| WCM-05 | P1 | Document approved source ingestion, deduplication and rights checks | Open |
+| WCM-05 | P1 | Document source ingestion, deduplication and rights checks | Well source adaptation added; rights review open |
 | WCM-06 | P1 | Public editorial provenance and relationship labels; private theological version control remains private | Partial |
-| WCM-07 | P1 | Verify weekly reflections, golden thread, map, reference practice, studio, bookmarks | Implemented; browser verification pending |
+| WCM-07 | P1 | Verify weekly reflections, golden thread, Well journey, map, reference practice, studio, bookmarks | Implemented; browser verification pending |
 | WCM-08 | P2 | Licensed Bible text only where permitted, complete language support, offline caching with tests | Open |
 | WCM-09 | P0 | Verify actual CI, community profile, rights decision and release gates | Open |
 
