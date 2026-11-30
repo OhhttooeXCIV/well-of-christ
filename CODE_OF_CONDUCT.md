@@ -1,0 +1,3 @@
+# Code of conduct
+
+Treat contributors and users with dignity, patience and respect. Welcome respectful theological disagreement, distinguish interpretation from evidence, and avoid harassment, personal attacks, discrimination, coercion or disclosure of private information. Do not use spiritual language to excuse abuse or shame people for distress. Respect confidentiality and consent. Report conduct concerns privately to the repository owner through an agreed private channel; do not post sensitive details in issues. Maintainers may remove inappropriate contributions or restrict participation proportionately. Do not retaliate against good-faith reports.

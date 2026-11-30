@@ -1,4 +1,4 @@
-import {React, useState, useEffect} from 'react';
+import { useState } from 'react';
 import Header from './components/layout/header';
 import Dashboard from './components/layout/dashboard';
 import { AppProvider } from './context/app-provider';

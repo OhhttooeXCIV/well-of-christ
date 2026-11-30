@@ -1,0 +1,3 @@
+# Contributing
+
+Read [development](dev_notes/DEVELOPMENT_GUIDE.md), [content governance](dev_notes/CONTENT_GUIDE.md) and [roadmap](dev_notes/ROADMAP.md). Search existing issues before opening a new one. Prefer one scoped PR linked to a roadmap ID or issue; include acceptance criteria, test results, accessibility impact and theological editorial changes. Run npm lint/build and Node dataset tests. Use synthetic test data only. Never submit private notes, credentials or unlicensed material. Licensing remains pending. Review is required before merging.

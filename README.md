@@ -1,57 +1,30 @@
-## The Well of Christ - Kingdom Dashboard
+# Well of Christ | Kingsmen
 
-"But whosoever drinketh of the water that I shall give him shall never thirst..." — John 4:14
+Kingsmen is the public devotional and connected study edition, derived from `kingsmen_devotional_study_neural_theme_network.html`. The existing Kingdom Manual remains at `ministry.html`. Living Word v9.2 is a separate private Python/SQLite edition and is not part of the public build.
 
-## Overview
+## Run
 
-The Well of Christ (WCM) is a progressive web application (PWA) designed as a digital discipleship manual. It transforms static theological notes into an interactive "Kingdom Dashboard." The app guides users from "Milk to Meat" through 17 thematic zones, fostering intimacy with God through interactive study, prayer, and reflection.
-
-## Key Features
-
-Zone-Based Navigation: Modules are grouped into logical spiritual zones (Foundation, Intimacy, Warfare, Library).
-
-Interactive Lessons: Features like Research Tasks, Word Studies, and Reflections move users from passive reading to active digging.
-
-Kingdom UI: A "Spectacular" aesthetic using Glassmorphism, Royal Colors (Gold/Slate), and premium typography (Cinzel, Lora).
-
-Localization: Fully bilingual (English / Sesotho).
-
-Offline-First Architecture: Built on React + Vite for speed and persistence via LocalStorage.
-
-## Quick Start
-
-Clone the repository:
-
-git clone [https://github.com/your-repo/well-of-christ.git](https://github.com/your-repo/well-of-christ.git)
-cd well-of-christ
-
-
-## Install dependencies:
-
-npm install
-
-
-## Run development server:
-
+Node.js 22 and npm:
+```sh
+npm ci
 npm run dev
-
-
-## Build for production:
-
 npm run build
+npm run preview
+```
+No Python server, token or database is needed for the public app. Publish the Vite `dist/` directory with a static host. No deployment is claimed until a hosted smoke test passes.
 
+## Study features
 
-## Tech Stack
+Architecture of the Well guided journey (four zones, four movements and a final challenge), devotional week, six-day reflections, golden thread, theme archive, Scripture-reference search, interactive neural map with evidence labels, bookmarks, reference practice and downloadable Word Studio cards. Reflections and bookmarks stay in local browser storage; this is not encryption or cross-device synchronization.
 
-Framework: React 18 + Vite
+The public dataset is a restricted projection of the original HTML: 23 themes, 184 Scripture-reference records and 94 evidenced links. No raw group messages, member names, activity analytics or Bible quotation text. Inferred theme titles are marked. Public-facing review of content rights remains required.
 
-Styling: Tailwind CSS + Custom "Royal" Theme
+## Documentation
 
-Icons: Lucide React
+- [Vision](dev_notes/THEOLOGY_AND_VISION.md)
+- [Development](dev_notes/DEVELOPMENT_GUIDE.md)
+- [Content governance](dev_notes/CONTENT_GUIDE.md)
+- [Roadmap](dev_notes/ROADMAP.md)
+- [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Support](SUPPORT.md)
 
-State: React Context API + LocalStorage Persistence
-
-## Project Lead
-
-Designed and developed by Sanfoka Digital.
-Lead developer - Ntula Otto Thoso
+Run `node --test tests/kingsmen-data.test.mjs`, `npm run lint` and `npm run build`. Licence remains pending owner approval.

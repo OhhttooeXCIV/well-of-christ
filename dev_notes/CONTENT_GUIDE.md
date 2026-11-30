@@ -1,63 +1,10 @@
-## Content Management Guide
+# Content and evidence governance
 
-This guide explains how to add new lessons, sermons, or modules to the application.
+The public Kingsmen dataset is an allowlisted projection from the original devotional neural archive. Themes retain stable IDs, titles, inferred status, date ranges, anchor references, books, motifs and Scripture-entry IDs. Scripture entries retain references, book, testament, day, date and theme ID. Network edges retain IDs, endpoints and shared references/books/motifs only. No private contributor identities, message highlights, audio analytics, raw Scripture quotations or speculative historical prose are published. Connections are editorial prompts, not proof. Do not invent missing days or imply historical chronology beyond recorded metadata.
 
-## How Content is Stored
+The existing Kingdom Manual content remains in src/data/manual-data.js and interface translations in translations.js. Add content with unique IDs and verified rights. Keep private original sources, recordings, journals, critiques, database and historical versions outside this repo. Confirm permission before publishing additional material or Bible translations. Preserve source attribution and record correction separately; use synthetic data in tests.
 
-All content lives in src/data/manualData.js. This is a structured text file that the app reads to display information.
+See the [vision](THEOLOGY_AND_VISION.md) and [roadmap](ROADMAP.md).
+## Architecture of the Well source adaptation
 
-## Adding a New Lesson
-
-To add a lesson, you must find the correct Module (e.g., "Warfare") inside manualData.js and add a new entry to its lessons list.
-
-## Lesson Structure Template
-
-Copy and paste this block to create a new lesson:
-
-{
-    id: 'unique_id_here', // e.g., 'war1'
-    title: 'Title of Lesson',
-    source: 'Source CSV Name', // e.g., 'Sermons 2.csv'
-    duration: '20 min',
-    content: [
-        { type: 'header', text: "Main Heading" },
-        { type: 'text', value: "Paragraph text goes here..." },
-        { type: 'scripture', text: "Scripture text...", reference: "John 3:16" },
-        
-        // INTERACTIVE BLOCKS
-        { 
-            type: 'research-task', 
-            id: 'res_unique_id', 
-            title: "Assignment Title", 
-            instruction: "What should the user do?", 
-            reveal: "The answer/insight.", 
-            explanation: "Why this matters." 
-        },
-        
-        { 
-            type: 'reflection', 
-            id: 'ref_unique_id', 
-            prompt: "Question for the user...", 
-            anchorPrompt: "Find a scripture...", 
-            anchorExample: { text: "Example Verse", justification: "Why this fits." } 
-        }
-    ],
-    conclusion: {
-        summary: "Brief summary.",
-        takeaways: ["Point 1", "Point 2"],
-        application: "Practical step.",
-        reflections: { inward: "...", outward: "..." },
-        callToAction: "...",
-        prayer: "...",
-        declaration: "..."
-    }
-}
-
-
-## Formatting Rules
-
-IDs: Must be unique. Use a prefix (e.g., war for Warfare, vis for Vision) + number.
-
-Icons: Use the exact icon names found in Lucide React (e.g., Sword, Crown).
-
-Language: Ensure Sesotho translations are added to src/data/translations.js for UI elements (buttons, headers).
+`src/kingsmen/well-guide.json` is the canonical guide, based on The Architecture of the Well (20 slide visuals) and Digging the Spiritual Well (514.8 seconds; visual landmarks sampled, narration not transcribed). Its four zone records and five movement records point to existing archive theme IDs, rather than duplicating themes or Scripture entries. The 20-slide index records source coverage and interpretive limitations. Suggested readings, archive associations and reflection prompts are editorial; video times are sampled landmarks. No raw media, quotations, personal data, or unverified comparative-doctrine detail is included. Confirm redistribution rights before publishing original media. Distinguish contested warfare interpretations from clinical claims, and do not imply that suffering proves disobedience.

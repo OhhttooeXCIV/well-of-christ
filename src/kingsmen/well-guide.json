@@ -1,0 +1,356 @@
+{
+  "title": "The Architecture of the Well",
+  "sourceNote": "Study adaptation of The Architecture of the Well (20 slides) and Digging the Spiritual Well (8:35 video). Slide visuals and sampled video frames were reviewed; audio narration was not transcribed. Video times are observed visual landmarks, not exact chapter boundaries.",
+  "introduction": "The two sources contrast reliance on external cisterns with a relationship that draws its life from God. The well is a ministry teaching metaphor, not a claim that believers no longer need community, support or care.",
+  "zones": [
+    {
+      "id": "foundation",
+      "part": "The base",
+      "title": "Foundation",
+      "question": "Who God is",
+      "summary": "The presentation connects the base to the Triune God, incarnation and salvation. The video describes this zone as knowing God.",
+      "slides": [
+        3,
+        4,
+        5,
+        16,
+        18
+      ],
+      "themes": [
+        "purpose-of-god",
+        "lamb-of-god",
+        "door-of-righteousness"
+      ]
+    },
+    {
+      "id": "intimacy",
+      "part": "The shaft",
+      "title": "Intimacy",
+      "question": "How we relate to Him",
+      "summary": "Identity before performance, surrender, prayer and rest are presented as dimensions of relationship rather than spiritual performance.",
+      "slides": [
+        3,
+        7,
+        8,
+        9,
+        11,
+        18
+      ],
+      "themes": [
+        "finding-rest",
+        "solitary-prayer",
+        "hearts-minds-focus",
+        "casting-cares"
+      ]
+    },
+    {
+      "id": "warfare",
+      "part": "The stone wall",
+      "title": "Warfare",
+      "question": "How we defend the relationship",
+      "summary": "The presentation discusses discernment, resistance to pride and spiritual practices. Its contested interpretations must not be treated as diagnoses of illness, fear, addiction or disagreement.",
+      "slides": [
+        3,
+        6,
+        12,
+        13,
+        14,
+        15,
+        18
+      ],
+      "themes": [
+        "courage-faith",
+        "obedience-better-than-sacrifice",
+        "radical-u-turn"
+      ]
+    },
+    {
+      "id": "library",
+      "part": "The bucket and rope",
+      "title": "Library",
+      "question": "Resources for the draw",
+      "summary": "Scripture, prayer, fasting, teaching and brotherhood support ongoing study. Practices are invitations to discernment, not tests of worth or substitutes for professional care.",
+      "slides": [
+        3,
+        16,
+        17,
+        19,
+        20
+      ],
+      "themes": [
+        "servanthood",
+        "sacrificing-for-others",
+        "love-your-neighbour"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "courage",
+      "title": "Courage to Stop Hiding",
+      "subtitle": "Guilt to covenant",
+      "time": "1:50",
+      "seconds": 110,
+      "slides": [
+        4,
+        7
+      ],
+      "zones": [
+        "foundation",
+        "intimacy"
+      ],
+      "summary": "The video contrasts Adam hiding in fear with Joshua responding to God's presence with courage. It asks the learner to consider the relationship beneath the visible deed.",
+      "comparison": [
+        "Hiding from the presence of God",
+        "Responding to the presence of God with courage"
+      ],
+      "question": "Am I seeking God's hand or His face?",
+      "reflection": "What would an honest response to God look like without confusing distress with disobedience?",
+      "readings": [
+        "Genesis 3:8–10",
+        "Joshua 1:9"
+      ],
+      "themes": [
+        "courage-faith",
+        "purpose-of-god",
+        "hearts-minds-focus"
+      ]
+    },
+    {
+      "id": "return",
+      "title": "Sankofa: Returning",
+      "subtitle": "Navigating the past",
+      "time": "3:26",
+      "seconds": 206,
+      "slides": [
+        8,
+        20
+      ],
+      "zones": [
+        "intimacy",
+        "warfare"
+      ],
+      "summary": "The video and presentation contrast Lot's wife looking toward what was judged with Abraham returning to the place of prayer. Their point is to recover truth and obedience rather than return to bondage.",
+      "comparison": [
+        "Return toward what should be left",
+        "Return to prayer and recovered truth"
+      ],
+      "question": "What did God tell you to leave or return to?",
+      "reflection": "Distinguish a clear scriptural responsibility from an uncertain impression. What can be reconsidered without revisiting harm?",
+      "readings": [
+        "Genesis 19:17–29",
+        "Jonah 3:1–3"
+      ],
+      "themes": [
+        "consequences-turning-back",
+        "radical-u-turn",
+        "obedience-better-than-sacrifice"
+      ]
+    },
+    {
+      "id": "glory",
+      "title": "Glory in the Valley",
+      "subtitle": "Hitting the bedrock",
+      "time": "4:48",
+      "seconds": 288,
+      "slides": [
+        7,
+        9,
+        11,
+        18
+      ],
+      "zones": [
+        "foundation",
+        "intimacy"
+      ],
+      "summary": "The video moves through mandate, corruption and restoration, then introduces the Discipline of Yet. The presentation contrasts conditional devotion with honest worship when the field remains empty.",
+      "comparison": [
+        "Devotion dependent on visible improvement",
+        "Faith that acknowledges loss and still chooses worship"
+      ],
+      "question": "Can I give God glory even here?",
+      "reflection": "Name what remains unresolved and what is within your responsibility. Waiting does not require denial of grief or inaction in the face of danger.",
+      "readings": [
+        "Habakkuk 3:17–19",
+        "Psalm 131:1–3",
+        "Mark 4:35–41"
+      ],
+      "themes": [
+        "finding-rest",
+        "casting-cares",
+        "deserve-the-glory",
+        "entitlement-denies-glory"
+      ]
+    },
+    {
+      "id": "servant",
+      "title": "Posture of a Servant",
+      "subtitle": "Drawing the water",
+      "time": "6:22",
+      "seconds": 382,
+      "slides": [
+        5,
+        10,
+        19
+      ],
+      "zones": [
+        "intimacy",
+        "library"
+      ],
+      "summary": "The video asks whether faithfulness can continue when motivation fades. Its practical patience includes discreet prayer, correction without humiliation, space without indifference, and holding truth and mercy together.",
+      "comparison": [
+        "Do I feel inspired?",
+        "Can I remain faithful?"
+      ],
+      "question": "Where can I serve without needing recognition?",
+      "reflection": "Choose a loving action within healthy boundaries, or simply reflect on what faithful patience means. Service does not require accepting exploitation.",
+      "readings": [
+        "Mark 10:43–45",
+        "Philippians 2:3–8",
+        "John 15:9–17"
+      ],
+      "themes": [
+        "servanthood",
+        "sacrificing-for-others",
+        "love-your-neighbour"
+      ]
+    },
+    {
+      "id": "challenge",
+      "title": "The Final Challenge",
+      "subtitle": "Examining the map",
+      "time": "8:02",
+      "seconds": 482,
+      "slides": [
+        9,
+        18,
+        20
+      ],
+      "zones": [
+        "foundation",
+        "intimacy",
+        "warfare",
+        "library"
+      ],
+      "summary": "The closing video asks what outcome must occur before the learner can rest. The presentation brings truth, intimacy and warfare together in surrender, and closes with responsibility, confession and brotherhood.",
+      "comparison": [
+        "Rest made conditional on a particular outcome",
+        "Rest sought in relationship while acting responsibly"
+      ],
+      "question": "Which outcome is necessary before you rest?",
+      "reflection": "Identify one truth to revisit. A question, prayer or action is equally valid; no commitment is forced.",
+      "readings": [
+        "Matthew 11:28–30",
+        "Psalm 131:1–3",
+        "Habakkuk 3:17–19"
+      ],
+      "themes": [
+        "finding-rest",
+        "seeking-first-kingdom",
+        "casting-cares"
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "n": 1,
+      "title": "Architecture of the Well",
+      "note": "The overarching ministry vision: external reliance to internal reality."
+    },
+    {
+      "n": 2,
+      "title": "Cisterns and wells",
+      "note": "Contrasts conditional reliance with a sustained relationship; a teaching analogy."
+    },
+    {
+      "n": 3,
+      "title": "Structure of the well",
+      "note": "Base, shaft, stone wall, bucket and rope correspond to the four zones."
+    },
+    {
+      "n": 4,
+      "title": "Body, soul and spirit",
+      "note": "The presentation uses a tripartite diagram to describe fall and regeneration; label this as its interpretive model."
+    },
+    {
+      "n": 5,
+      "title": "First Adam and Last Adam",
+      "note": "Contrasts grasping autonomy with Christ's self-giving obedience."
+    },
+    {
+      "n": 6,
+      "title": "Comparative doctrine",
+      "note": "Presents a confessional comparison of religious traditions. Detailed claims are withheld from the public lesson pending accurate, fair source verification."
+    },
+    {
+      "n": 7,
+      "title": "High achiever, troubled soul, surrendered son",
+      "note": "Contrasts working for identity or from pain with working from received identity; these are teaching figures, not psychological categories."
+    },
+    {
+      "n": 8,
+      "title": "The Sankofa loop",
+      "note": "Contrasts Lot's wife with Abraham; distinguishes returning to bondage from recovering truth."
+    },
+    {
+      "n": 9,
+      "title": "The Discipline of Yet",
+      "note": "Habakkuk 3 and Psalm 131 connect faithful waiting with relinquishing the demand for certainty."
+    },
+    {
+      "n": 10,
+      "title": "Selflessness: leaving the centre",
+      "note": "Examines recognition, motives, gratitude and making room for others."
+    },
+    {
+      "n": 11,
+      "title": "The storm",
+      "note": "Mark 4 imagery distinguishes external circumstances from internal reactions; not every storm originates in personal disobedience."
+    },
+    {
+      "n": 12,
+      "title": "Spiritual warfare",
+      "note": "The source discusses torment, compulsion and defilement. These are not clinical explanations or diagnostic criteria."
+    },
+    {
+      "n": 13,
+      "title": "Leviathan and resistance",
+      "note": "The source associates pride and resistance with Job 41 imagery. This interpretation is not an explicit scriptural diagnosis of a person."
+    },
+    {
+      "n": 14,
+      "title": "Python and resistance",
+      "note": "The source uses spiritual warfare imagery around manipulation and discernment. Specific causal claims require contextual examination."
+    },
+    {
+      "n": 15,
+      "title": "Authority, redemption and renunciation",
+      "note": "Presents a ministry framework using Luke 10:19, 1 John 4:4, Ephesians 1:7, 1 John 1:7 and 1 Corinthians 6:19–20; no deliverance protocol is reproduced."
+    },
+    {
+      "n": 16,
+      "title": "The Holy Spirit",
+      "note": "Moves from prophetic preparation to Christ's ministry, resurrection and indwelling. The source's dormant/active language is metaphorical interpretation requiring review."
+    },
+    {
+      "n": 17,
+      "title": "Fasting and Nineveh",
+      "note": "Contrasts performance with humility and repentance; Matthew 6:16 and Jonah 3. No fasting regimen is prescribed."
+    },
+    {
+      "n": 18,
+      "title": "Truth, intimacy and warfare",
+      "note": "Shows the convergence of the three dimensions in surrender."
+    },
+    {
+      "n": 19,
+      "title": "Saved to serve",
+      "note": "Servanthood is framed through motives, conduct and availability to God."
+    },
+    {
+      "n": 20,
+      "title": "Kingsmen declaration",
+      "note": "Closes with honesty, surrender, responsibility, return and brotherhood; summarized rather than turned into a compulsory checklist."
+    }
+  ]
+}

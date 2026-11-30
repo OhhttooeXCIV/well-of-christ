@@ -1,54 +1,17 @@
-## Development Guide
+# Development guide
 
-This document outlines the technical architecture and coding standards for The Well of Christ project.
+## Two editions, separate boundaries
 
-1. ## Architecture Overview
+The public Kingsmen experience uses Vite as a build tool, vanilla HTML/CSS/JS in `src/kingsmen/`, and a public-safe JSON dataset. The original React Kingdom Manual remains at `ministry.html`; its existing components and content are preserved. Both are static build entries. No Python or SQLite is required for the public repository. The private Living Word v9.2 remains a separate local application, with private data and independent release history.
 
-The app follows a Modular Monolith pattern on the frontend.
+## Build and tests
 
-View Layer: React Functional Components.
-Data Layer: Static JSON (src/data/manualData.js) serving as an immutable database.
-State Layer: React Context (AppContext) managing global themes, language, and navigation state.
-Persistence: localStorage is used to save user progress (Reflections, Notes, Research) to ensure data privacy and offline capability without a backend.
+Use Node 22, `npm ci`, `npm run dev`, `npm run lint`, `npm run build` and `node --test tests/kingsmen-data.test.mjs`. Vite emits static files to dist. A build is not evidence of browser usability; verify desktop/mobile layouts, navigation, filters, local persistence and keyboard interaction.
 
-2. ## Folder Structure
+## Canonical ownership
 
-src/
-├── components/
-│   ├── layout/       # Structural components (Header, Dashboard, ZoneSelector)
-│   └── content/      # Lesson components (LessonReader, Reflection, WordStudy)
-├── context/          # Global State (AppProvider, AppContext)
-├── data/             # Static Content & Translations
-└── index.css         # Global Styles & Tailwind Directives
+`index.html` is the Kingsmen entry; `src/kingsmen/app.js` controls views, `style.css` owns the public design system, `study-data.json` holds the public reference projection; `well-guide.json` owns source-derived guide metadata, and `well.js` renders the guided journey using canonical theme IDs. `ministry.html` and the existing React src components retain the manual. Do not add archived HTML snapshots, private DBs or duplicate docs. LocalStorage is device-only, plaintext and not a backup. No automatic upload or sync. Avoid entering sensitive personal information.
 
-3. ## Core ConceptsThe "Lesson Reader" Engine
+## Quality gates
 
-The LessonReader.jsx component is the heart of the app. It takes a lesson object and iterates through its content array. It uses a Switch Statement to render different block types (text, scripture, reflection, research-task, etc.).
-
-## Adding New Block Types: To add a new type of content (e.g., "Video"), you must:
-
-a. Create the component in components/content/.
-b. Import it into LessonReader.jsx.
-c. Add a case 'video': to the switch statement.
-
-## Theming System
-
-We use Tailwind's darkMode: 'class' strategy.
-Colors: Defined in tailwind.config.js. Use bg-royal-950 for dark backgrounds and text-gold-500 for accents.
-Glassmorphism: Use utility classes .glass-light and .glass-dark defined in index.css.
-
-## Localization
-
-All UI text is pulled from src/data/translations.js via the t('key') helper function from AppContext.
-Rule: Never hardcode text in components. Always add it to translations.js first.
-
-4. ## Coding Standards
-
-Functional Components: Use Arrow Functions (const Component = () => {}).
-Hooks: Always extract complex logic into custom hooks or Context.
-Tailwind: Use utility classes. Avoid inline styles.
-Clean Code: Comments should explain why, not what.
-
-5. ## DeploymentThe app is optimized for Vercel.
-
-Push to dev branch for preview.Push to main branch for production.
+CI runs dataset tests, syntax, React lint and Vite build. Do not suppress failures. Use reviewable PRs, verify deployed output before release, and keep independent private edition changes out of this public repo.
