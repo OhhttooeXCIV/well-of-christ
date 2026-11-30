@@ -1,54 +1,23 @@
-## Development Guide
+# Development guide
 
-This document outlines the technical architecture and coding standards for The Well of Christ project.
+## Architecture and canonical ownership
 
-1. ## Architecture Overview
+- `src/`: existing React/Vite dashboard; lesson reader, layout, shared UI and Context.
+- `src/data/manual-data.js`: existing public lesson content; `translations.js` owns interface translations.
+- `formation_service/`: local Python service adapted from private Living Word v9.2 formation workflows. SQLite stores personal entries, return dates, weekly reflections and prayer intentions; generic comparison works on user-supplied paragraphs.
+- `dev_notes/`: canonical documentation; do not introduce duplicate README copies or parallel frontend snapshots.
+- `.github/`: contribution and quality gates.
 
-The app follows a Modular Monolith pattern on the frontend.
+The React app currently persists UI preferences and study state in localStorage. The Python service is independent. Do not describe it as integrated or migrate data until an explicit migration and rollback path is tested. See [roadmap](ROADMAP.md).
 
-View Layer: React Functional Components.
-Data Layer: Static JSON (src/data/manualData.js) serving as an immutable database.
-State Layer: React Context (AppContext) managing global themes, language, and navigation state.
-Persistence: localStorage is used to save user progress (Reflections, Notes, Research) to ensure data privacy and offline capability without a backend.
+## Local commands
 
-2. ## Folder Structure
+From the root, `npm ci`, `npm run dev`, `npm run lint`, `npm run build`. Python: `python -m unittest discover -s formation_service -v`; `python -m formation_service.server`. Use `KINGSMEN_DB` to select a local SQLite path; never point tests at a real database. The server accepts same-origin requests with X-Atlas-Token and does not enable cross-origin access. It serves JSON only. Session tokens must not be committed or logged outside the terminal.
 
-src/
-├── components/
-│   ├── layout/       # Structural components (Header, Dashboard, ZoneSelector)
-│   └── content/      # Lesson components (LessonReader, Reflection, WordStudy)
-├── context/          # Global State (AppProvider, AppContext)
-├── data/             # Static Content & Translations
-└── index.css         # Global Styles & Tailwind Directives
+## Engineering rules
 
-3. ## Core ConceptsThe "Lesson Reader" Engine
+Reuse existing React components and design tokens, support keyboard controls and responsive reflow, bound long readers, and keep draft input intact when opening a source. Avoid new dependencies without a clear reason. Document API changes and write regression tests; preserve existing data and avoid destructive migrations. Public hosting of the React build does not imply hosting the local Python service.
 
-The LessonReader.jsx component is the heart of the app. It takes a lesson object and iterates through its content array. It uses a Switch Statement to render different block types (text, scripture, reflection, research-task, etc.).
+CI runs lint, build and Python unit tests. Existing lint/build failures must be corrected rather than suppressed. Branch changes through a reviewable PR; require successful checks before merge. Branch protection is an administrator task until verified.
 
-## Adding New Block Types: To add a new type of content (e.g., "Video"), you must:
-
-a. Create the component in components/content/.
-b. Import it into LessonReader.jsx.
-c. Add a case 'video': to the switch statement.
-
-## Theming System
-
-We use Tailwind's darkMode: 'class' strategy.
-Colors: Defined in tailwind.config.js. Use bg-royal-950 for dark backgrounds and text-gold-500 for accents.
-Glassmorphism: Use utility classes .glass-light and .glass-dark defined in index.css.
-
-## Localization
-
-All UI text is pulled from src/data/translations.js via the t('key') helper function from AppContext.
-Rule: Never hardcode text in components. Always add it to translations.js first.
-
-4. ## Coding Standards
-
-Functional Components: Use Arrow Functions (const Component = () => {}).
-Hooks: Always extract complex logic into custom hooks or Context.
-Tailwind: Use utility classes. Avoid inline styles.
-Clean Code: Comments should explain why, not what.
-
-5. ## DeploymentThe app is optimized for Vercel.
-
-Push to dev branch for preview.Push to main branch for production.
+The local formation DB is plaintext. Keep it on a private machine; back it up securely before changing versions. Never run the development service on a public interface.

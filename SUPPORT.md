@@ -1,0 +1,3 @@
+# Support
+
+For reproducible software defects or feature requests, use the issue templates. Search existing issues first and include version, environment and redacted reproduction steps. For setup see [development guide](dev_notes/DEVELOPMENT_GUIDE.md). For content questions see [content governance](dev_notes/CONTENT_GUIDE.md). Do not use public issues for personal prayer, pastoral or medical matters. Contact your chosen trusted pastoral or professional support privately where appropriate.

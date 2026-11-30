@@ -1,0 +1,3 @@
+# Security policy
+
+The React dashboard and local Python API are development-stage. No supported production version is declared. Report security issues privately to the repository owner (use GitHub private vulnerability reporting if enabled); do not publish exploits, tokens, prayer records or personal data. Include affected commit, reproduction with synthetic data and impact. The local API binds to loopback, uses a session token and rejects unexpected origins/hosts. SQLite is plaintext; do not expose the server publicly or place private databases, corpus files or exports in Git. Security review and encryption/recovery remain release gates.

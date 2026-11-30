@@ -1,57 +1,37 @@
-## The Well of Christ - Kingdom Dashboard
+# Well of Christ | Kingdom Dashboard
 
-"But whosoever drinketh of the water that I shall give him shall never thirst..." — John 4:14
+> John 4:14 — The Well of Christ.
 
-## Overview
+A digital discipleship and theological research workspace. The existing React dashboard is the public-facing learning experience; Living Word provides the foundation for a private, local-first formation and research service.
 
-The Well of Christ (WCM) is a progressive web application (PWA) designed as a digital discipleship manual. It transforms static theological notes into an interactive "Kingdom Dashboard." The app guides users from "Milk to Meat" through 17 thematic zones, fostering intimacy with God through interactive study, prayer, and reflection.
+## Run the dashboard
 
-## Key Features
+Requires Node.js 22 (or another version supported by Vite 7).
 
-Zone-Based Navigation: Modules are grouped into logical spiritual zones (Foundation, Intimacy, Warfare, Library).
-
-Interactive Lessons: Features like Research Tasks, Word Studies, and Reflections move users from passive reading to active digging.
-
-Kingdom UI: A "Spectacular" aesthetic using Glassmorphism, Royal Colors (Gold/Slate), and premium typography (Cinzel, Lora).
-
-Localization: Fully bilingual (English / Sesotho).
-
-Offline-First Architecture: Built on React + Vite for speed and persistence via LocalStorage.
-
-## Quick Start
-
-Clone the repository:
-
-git clone [https://github.com/your-repo/well-of-christ.git](https://github.com/your-repo/well-of-christ.git)
-cd well-of-christ
-
-
-## Install dependencies:
-
-npm install
-
-
-## Run development server:
-
+```sh
+npm ci
 npm run dev
+```
 
+Use `npm run build` and `npm run lint` for engineering checks.
 
-## Build for production:
+## Local formation service
 
-npm run build
+Python 3.10+, standard library only. From the repository root:
 
+```sh
+python -m unittest discover -s formation_service -v
+python -m formation_service.server
+```
 
-## Tech Stack
+The service binds to 127.0.0.1:8765 and prints a session token. It is a separate local API, not yet connected to the React dashboard. Do not expose it to the internet. Private data is stored locally and is not encrypted. Start with synthetic fixtures or locally supplied material; do not commit personal notes, manuscripts or unlicensed content.
 
-Framework: React 18 + Vite
+## Documentation
 
-Styling: Tailwind CSS + Custom "Royal" Theme
+- [Vision and theological principles](dev_notes/THEOLOGY_AND_VISION.md)
+- [Architecture, setup and development](dev_notes/DEVELOPMENT_GUIDE.md)
+- [Content and evidence governance](dev_notes/CONTENT_GUIDE.md)
+- [Implementation plan and readiness](dev_notes/ROADMAP.md)
+- [Contributing](CONTRIBUTING.md), [Security](SECURITY.md), [Support](SUPPORT.md)
 
-Icons: Lucide React
-
-State: React Context API + LocalStorage Persistence
-
-## Project Lead
-
-Designed and developed by Sanfoka Digital.
-Lead developer - Ntula Otto Thoso
+The public repository does not confer a licence to redistribute ministry content. Licensing is pending owner approval. Existing offline, translation completeness and accessibility claims require acceptance testing.
